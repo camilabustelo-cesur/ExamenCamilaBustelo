@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">Mon App de Fruits</string>
+    <string name="accion_editar">Éditer</string>
+    <string name="accion_eliminar">Supprimer</string>
+    <string name="editar_fruta">Éditer %1$s</string>
+    <string name="aceptar">Accepter</string>
+    <string name="cancelar">Annuler</string>
+    <string name="fruta_eliminada">%1$s supprimé(e)</string>
+    <string name="nueva_fruta">Nouveau fruit</string>
+    <string name="limpiar">Effacer</string>
+    <string name="cambiar_idioma">Changer de langue</string>
+    <string name="eliminar_todas_frutas">Tout supprimer</string>
+    <string name="confirmar_eliminar_todas">Voulez-vous vraiment supprimer tous les fruits?</string>
+    <string name="eliminar_fruta">Supprimer %1$s</string>
+    <string name="confirmar_eliminar_fruta">Voulez-vous vraiment supprimer %1$s?</string>
+    <string name="deshacer">Annuler</string>
+    <string name="todas_frutas_eliminadas">Tous les fruits ont été supprimés</string>
+    <string name="nombre_fruta">Nom du fruit</string>
+    <string name="guardar">Enregistrer</string>
+    <string name="cerrar">Fermer</string>
+    <string name="fruta">Fruit</string>
+    <string name="descripcion">Description</string>
+    <string name="precio">Prix</string>
+    <string name="origen">Origine</string>
+    <string name="temporada">Saison</string>
+    <string name="color">Couleur</string>
+    <string name="volver">Retour</string>
+    <string name="valor_nutricional">Valeur nutritionnelle</string>
+    <string name="detalle_visto">Vous avez visité : %1$s</string>
+    <string name="detalle_color">Couleur : %1$s</string>
+    <string name="detalle_origen">Origine : %1$s</string>
+    <string name="detalle_temporada">Saison : %1$s</string>
+    <string name="detalle_precio">Prix : %1$s €/Kg</string>
+    <string name="detalle_valor_nutricional">Valeur nutritionnelle : %1$s</string>
+    <string name="detalle_descripcion">Description : %1$s</string>
+
+    <string name="add_fruta_nombre">Nouveau fruit %1$d</string>
+    <string name="add_fruta_desc">Inconnu</string>
+    <string name="add_fruta_origen">Espagne</string>
+    <string name="add_fruta_temporada">Toute l\'année</string>
+    <string name="add_fruta_color">Violet</string>
+    <string name="add_fruta_valor">Beaucoup de vitamines</string>
+
+    <string name="fruta_fresas_nombre">Fraises</string>
+    <string name="fruta_fresas_desc">La fraise de Huelva, la meilleure du monde.</string>
+    <string name="fruta_fresas_origen">Huelva, Espagne</string>
+    <string name="fruta_fresas_temporada">Printemps</string>
+    <string name="fruta_fresas_color">Rouge vif</string>
+    <string name="fruta_fresas_valor">Riches en vitamine C et antioxydants</string>
+
+    <string name="fruta_manzanas_nombre">Pommes</string>
+    <string name="fruta_manzanas_desc">Pommes golden, pink lady…</string>
+    <string name="fruta_manzanas_origen">Lleida, Espagne</string>
+    <string name="fruta_manzanas_temporada">Automne</string>
+    <string name="fruta_manzanas_color">Verte ou rouge</string>
+    <string name="fruta_manzanas_valor">Apporte des fibres et de la vitamine C</string>
+
+    <string name="fruta_peras_nombre">Poires</string>
+    <string name="fruta_peras_desc">Poires blanquilla, conférence, limonera…</string>
+    <string name="fruta_peras_origen">Aragon, Espagne</string>
+    <string name="fruta_peras_temporada">Été - Automne</string>
+    <string name="fruta_peras_color">Verte ou jaunâtre</string>
+    <string name="fruta_peras_valor">Source de fibres et d\'antioxydants naturels</string>
+
+    <string name="fruta_bananas_nombre">Bananes</string>
+    <string name="fruta_bananas_desc">Banane des Canaries, meilleure que les bananes</string>
+    <string name="fruta_bananas_origen">Îles Canaries</string>
+    <string name="fruta_bananas_temporada">Toute l\'année</string>
+    <string name="fruta_bananas_color">Jaune intense</string>
+    <string name="fruta_bananas_valor">Source de potassium et d\'énergie naturelle</string>
+
+    <string name="fruta_cerezas_nombre">Cerises</string>
+    <string name="fruta_cerezas_desc">Cerises de la Vallée du Jerte</string>
+    <string name="fruta_cerezas_origen">Vallée du Jerte, Espagne</string>
+    <string name="fruta_cerezas_temporada">Printemps</string>
+    <string name="fruta_cerezas_color">Rouge foncé brillant</string>
+    <string name="fruta_cerezas_valor">Apporte des antioxydants et de la mélatonine naturelle</string>
+
+    <string name="fruta_naranjas_nombre">Oranges</string>
+    <string name="fruta_naranjas_desc">Oranges de Valence</string>
+    <string name="fruta_naranjas_origen">Valence, Espagne</string>
+    <string name="fruta_naranjas_temporada">Hiver - Printemps</string>
+    <string name="fruta_naranjas_color">Orange</string>
+    <string name="fruta_naranjas_valor">Riches en vitamine C et acide folique</string>
+
+    <string name="fruta_frambuesas_nombre">Framboises</string>
+    <string name="fruta_frambuesas_desc">Les framboises apportent potassium, fer et calcium…</string>
+    <string name="fruta_frambuesas_origen">Huesca, Espagne</string>
+    <string name="fruta_frambuesas_temporada">Été</string>
+    <string name="fruta_frambuesas_color">Rouge rosé</string>
+    <string name="fruta_frambuesas_valor">Riches en fibres, potassium et antioxydants</string>
+</resources>

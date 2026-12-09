@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">我的水果应用</string>
+    <string name="accion_editar">编辑</string>
+    <string name="accion_eliminar">删除</string>
+    <string name="editar_fruta">编辑 %1$s</string>
+    <string name="aceptar">确定</string>
+    <string name="cancelar">取消</string>
+    <string name="fruta_eliminada">%1$s 已删除</string>
+    <string name="nueva_fruta">新水果</string>
+    <string name="limpiar">清除</string>
+    <string name="cambiar_idioma">切换语言</string>
+    <string name="eliminar_todas_frutas">清空所有水果</string>
+    <string name="confirmar_eliminar_todas">确定要删除所有水果吗？</string>
+    <string name="eliminar_fruta">删除 %1$s</string>
+    <string name="confirmar_eliminar_fruta">确定要删除 %1$s 吗？</string>
+    <string name="deshacer">撤销</string>
+    <string name="todas_frutas_eliminadas">所有水果已删除</string>
+    <string name="nombre_fruta">水果名称</string>
+    <string name="guardar">保存</string>
+    <string name="cerrar">关闭</string>
+    <string name="fruta">水果</string>
+    <string name="descripcion">描述</string>
+    <string name="precio">价格</string>
+    <string name="origen">产地</string>
+    <string name="temporada">季节</string>
+    <string name="color">颜色</string>
+    <string name="volver">返回</string>
+    <string name="valor_nutricional">营养价值</string>
+    <string name="detalle_visto">你已查看：%1$s</string>
+    <string name="detalle_color">颜色：%1$s</string>
+    <string name="detalle_origen">产地：%1$s</string>
+    <string name="detalle_temporada">季节：%1$s</string>
+    <string name="detalle_precio">价格：%1$s €/Kg</string>
+    <string name="detalle_valor_nutricional">营养价值：%1$s</string>
+    <string name="detalle_descripcion">描述：%1$s</string>
+
+    <string name="add_fruta_nombre">新水果 %1$d</string>
+    <string name="add_fruta_desc">未知</string>
+    <string name="add_fruta_origen">西班牙</string>
+    <string name="add_fruta_temporada">全年</string>
+    <string name="add_fruta_color">紫色</string>
+    <string name="add_fruta_valor">富含维生素</string>
+
+    <string name="fruta_fresas_nombre">草莓</string>
+    <string name="fruta_fresas_desc">韦尔瓦草莓，世界上最好的。</string>
+    <string name="fruta_fresas_origen">西班牙韦尔瓦</string>
+    <string name="fruta_fresas_temporada">春季</string>
+    <string name="fruta_fresas_color">鲜红色</string>
+    <string name="fruta_fresas_valor">富含维生素C和抗氧化物</string>
+
+    <string name="fruta_manzanas_nombre">苹果</string>
+    <string name="fruta_manzanas_desc">金苹果、粉红佳人苹果……</string>
+    <string name="fruta_manzanas_origen">西班牙莱里达</string>
+    <string name="fruta_manzanas_temporada">秋季</string>
+    <string name="fruta_manzanas_color">绿色或红色</string>
+    <string name="fruta_manzanas_valor">提供纤维和维生素C</string>
+
+    <string name="fruta_peras_nombre">梨</string>
+    <string name="fruta_peras_desc">布兰基利亚梨、康弗伦斯梨、利莫内拉梨……</string>
+    <string name="fruta_peras_origen">西班牙阿拉贡</string>
+    <string name="fruta_peras_temporada">夏季 - 秋季</string>
+    <string name="fruta_peras_color">绿色或淡黄色</string>
+    <string name="fruta_peras_valor">纤维和天然抗氧化物的来源</string>
+
+    <string name="fruta_bananas_nombre">香蕉</string>
+    <string name="fruta_bananas_desc">加那利香蕉，比普通香蕉更好</string>
+    <string name="fruta_bananas_origen">加那利群岛</string>
+    <string name="fruta_bananas_temporada">全年</string>
+    <string name="fruta_bananas_color">深黄色</string>
+    <string name="fruta_bananas_valor">钾和天然能量的来源</string>
+
+    <string name="fruta_cerezas_nombre">樱桃</string>
+    <string name="fruta_cerezas_desc">赫尔特山谷樱桃</string>
+    <string name="fruta_cerezas_origen">西班牙赫尔特山谷</string>
+    <string name="fruta_cerezas_temporada">春季</string>
+    <string name="fruta_cerezas_color">深亮红色</string>
+    <string name="fruta_cerezas_valor">提供抗氧化物和天然褪黑素</string>
+
+    <string name="fruta_naranjas_nombre">橙子</string>
+    <string name="fruta_naranjas_desc">瓦伦西亚橙子</string>
+    <string name="fruta_naranjas_origen">西班牙瓦伦西亚</string>
+    <string name="fruta_naranjas_temporada">冬季 - 春季</string>
+    <string name="fruta_naranjas_color">橙色</string>
+    <string name="fruta_naranjas_valor">富含维生素C和叶酸</string>
+
+    <string name="fruta_frambuesas_nombre">覆盆子</string>
+    <string name="fruta_frambuesas_desc">覆盆子富含钾、铁和钙……</string>
+    <string name="fruta_frambuesas_origen">西班牙韦斯卡</string>
+    <string name="fruta_frambuesas_temporada">夏季</string>
+    <string name="fruta_frambuesas_color">玫瑰红</string>
+    <string name="fruta_frambuesas_valor">富含纤维、钾和抗氧化物</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/addFruta"
+        android:title="@string/nueva_fruta"
+        android:icon="@drawable/ic_addfruta"
+        app:showAsAction="ifRoom"/>
+    <item android:id="@+id/delete"
+        android:title="@string/limpiar"
+        android:icon="@drawable/delete"
+        app:showAsAction="ifRoom"/>
+    <item android:id="@+id/changeLanguage"
+        android:title="@string/cambiar_idioma"
+        app:showAsAction="never"/>
+</menu>
+
+

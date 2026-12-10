@@ -1,8 +1,66 @@
 <resources>
-    <!-- Base application theme. -->
-    <style name="Base.Theme.EjemploRV26v2" parent="Theme.Material3.DayNight.NoActionBar" />
+    <!-- Tema base con la paleta de colors.xml -->
+    <style name="Base.Theme.EjemploRV26v2" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pet_primary</item>
+        <item name="colorOnPrimary">@color/pet_on_primary</item>
+        <item name="colorPrimaryContainer">@color/pet_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/pet_on_primary_container</item>
+        <item name="colorPrimaryInverse">@color/pet_inverse_primary</item>
+
+        <item name="colorSecondary">@color/pet_secondary</item>
+        <item name="colorOnSecondary">@color/pet_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/pet_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/pet_on_secondary_container</item>
+
+        <item name="android:colorBackground">@color/pet_background</item>
+        <item name="colorOnBackground">@color/pet_on_background</item>
+        <item name="colorSurface">@color/pet_surface</item>
+        <item name="colorOnSurface">@color/pet_on_surface</item>
+        <item name="colorSurfaceVariant">@color/pet_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/pet_on_surface_variant</item>
+        <item name="colorOutline">@color/pet_outline</item>
+        <item name="colorOutlineVariant">@color/pet_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/pet_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/pet_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/pet_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/pet_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/pet_surface_container_highest</item>
+        <item name="colorSurfaceBright">@color/pet_surface_bright</item>
+        <item name="colorSurfaceDim">@color/pet_surface_dim</item>
+        <item name="colorSurfaceInverse">@color/pet_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/pet_inverse_on_surface</item>
+
+        <item name="colorError">@color/pet_error</item>
+        <item name="colorOnError">@color/pet_on_error</item>
+        <item name="colorErrorContainer">@color/pet_error_container</item>
+        <item name="colorOnErrorContainer">@color/pet_on_error_container</item>
+    </style>
 
     <style name="Theme.EjemploRV26v2" parent="Base.Theme.EjemploRV26v2" />
 
-    <style name="Theme.EjemploRV26v2.Detalle" parent="Theme.Material3.DayNight" />
+    <!-- Pantallas secundarias (detalle y alta): misma paleta + ActionBar con flecha de volver -->
+    <style name="Theme.EjemploRV26v2.Detalle" parent="Base.Theme.EjemploRV26v2">
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+        <item name="actionBarStyle">@style/PetActionBar</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.Material3.Dark.ActionBar</item>
+    </style>
+
+    <style name="PetActionBar" parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@color/pet_primary</item>
+        <item name="titleTextStyle">@style/PetActionBarTitle</item>
+    </style>
+
+    <style name="PetActionBarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/pet_on_primary</item>
+    </style>
+
+    <!-- Estilo común de los datos mostrados en el detalle -->
+    <style name="DetalleDato">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/pet_on_surface</item>
+    </style>
 </resources>

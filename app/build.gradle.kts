@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.jlara.ejemplorv26v2"
+    namespace = "cbustelo.ExamenBustelo"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.jlara.ejemplorv26v2"
+        applicationId = "cbustelo.ExamenBustelo"
         minSdk = 33
         targetSdk = 36
         versionCode = 1

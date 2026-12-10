@@ -17,6 +17,10 @@
             android:exported="false"
             android:theme="@style/Theme.EjemploRV26v2.Detalle" />
         <activity
+            android:name=".NuevaMascotaActivity"
+            android:exported="false"
+            android:theme="@style/Theme.EjemploRV26v2.Detalle" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/pet_surface"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="3dp"
+    app:contentPadding="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/ivCuidadoMascota"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:contentDescription="@string/cuidadoMascota"
+            android:scaleType="fitCenter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="8dp"
+            android:textColor="@color/pet_on_surface"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/tvEstado"
+            app:layout_constraintStart_toEndOf="@id/ivCuidadoMascota"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Luna" />
+
+        <TextView
+            android:id="@+id/tvEstado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_estado"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="3dp"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvNombre"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Pendiente" />
+
+        <TextView
+            android:id="@+id/tvTipoCuidado"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/pet_on_surface"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivCuidadoMascota"
+            app:layout_constraintTop_toBottomOf="@id/tvNombre"
+            tools:text="Paseo" />
+
+        <TextView
+            android:id="@+id/tvFecha"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:drawablePadding="4dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/pet_on_surface_variant"
+            app:drawableTint="@color/pet_on_surface_variant"
+            android:textSize="13sp"
+            app:drawableStartCompat="@drawable/ic_calendar"
+            app:layout_constraintStart_toEndOf="@id/ivCuidadoMascota"
+            app:layout_constraintTop_toBottomOf="@id/tvTipoCuidado"
+            tools:text="12/12/2026" />
+
+        <TextView
+            android:id="@+id/tvHora"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:drawablePadding="4dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/pet_on_surface_variant"
+            app:drawableTint="@color/pet_on_surface_variant"
+            android:textSize="13sp"
+            app:drawableStartCompat="@drawable/ic_clock"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvFecha"
+            app:layout_constraintStart_toEndOf="@id/tvFecha"
+            tools:text="09:00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>
